@@ -14,6 +14,7 @@ Group: System/Libraries
 # (tpg) sort cores
 Patch0: sort_cores.patch
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: media-player-info
 BuildRequires: pkgconfig(Qt5Core)
 BuildRequires: pkgconfig(Qt5Xml)
