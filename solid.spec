@@ -15,6 +15,7 @@ Group: System/Libraries
 Patch0: sort_cores.patch
 BuildRequires: cmake(ECM)
 BuildRequires: extra-cmake-modules-plasma5
+BuildRequires: cmake(Qt5LinguistTools)
 BuildRequires: media-player-info
 BuildRequires: pkgconfig(Qt5Core)
 BuildRequires: pkgconfig(Qt5Xml)
